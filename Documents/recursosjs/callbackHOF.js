@@ -17,4 +17,8 @@
  //chamada da função de alta ordem
  const resultadoSoma = calcular(10,8, soma);
  console.log("A soma dos dois valores é:",resultadoSoma);
- 
+  
+ const resultadoSoma = calcular(25,15 subtrair);
+ console.log ("A subtracao dos dois numeros é:", resultadoSubtracao);
+
+
