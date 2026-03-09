@@ -20,5 +20,6 @@
   
  const resultadoSoma = calcular(25,15, subtrair);
  console.log ("A subtracao dos dois numeros é:", resultadoSubtracao);
+ 
 
 
